@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.SQLTransformer","timestamp":1795931657454,"sparkVersion":"4.2.0","uid":"SQLTransformer_7b94fd740834","paramMap":{"statement":"SELECT *, (station_idx + 0.0) AS station_freq_rank FROM __THIS__"},"defaultParamMap":{}}

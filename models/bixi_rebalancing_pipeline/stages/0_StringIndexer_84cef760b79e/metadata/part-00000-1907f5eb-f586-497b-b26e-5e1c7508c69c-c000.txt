@@ -1,1 +1,0 @@
-{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1795918752393,"sparkVersion":"4.2.0","uid":"StringIndexer_84cef760b79e","paramMap":{"handleInvalid":"keep","inputCol":"station_name","outputCol":"station_idx"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_84cef760b79e__output","stringOrderType":"frequencyDesc"}}
