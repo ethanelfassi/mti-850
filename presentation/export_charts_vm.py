@@ -283,7 +283,9 @@ def main() -> None:
     print(f"Lecture Parquet : {features_path}")
     print(f"Chargement PipelineModel : {model_path}")
 
-    df_data = spark.read.parquet(features_path)
+    df_data = spark.read.parquet(features_path).drop(
+        "station_idx", "arrondissement_idx", "station_freq_rank", "features"
+    )
     pipeline_model = PipelineModel.load(model_path)
 
     test_df = df_data.filter(F.col("hour_ts") >= F.lit("2026-06-16 00:00:00"))
